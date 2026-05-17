@@ -1,0 +1,12 @@
+{
+  "verifiedAt": "2026-05-17T09:06:13.463Z",
+  "servers": {
+    "github": "ok",
+    "context7": "ok",
+    "playwright": "ok",
+    "postgres": "skipped",
+    "supabase": "skipped",
+    "better-auth": "ok",
+    "payload": "skipped"
+  }
+}
